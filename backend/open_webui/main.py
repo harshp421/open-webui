@@ -1886,6 +1886,8 @@ generate_chat_completion = chat_completion
 
 
 from open_webui.utils.anthropic import (
+import utils.transport
+import utils.session
     convert_anthropic_to_openai_payload,
     convert_openai_to_anthropic_response,
     openai_stream_to_anthropic_stream,
